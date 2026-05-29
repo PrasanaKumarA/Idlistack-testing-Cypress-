@@ -1,0 +1,23 @@
+{
+  "invalidData": {
+    "name": "Test Org Invalid",
+    "phone": "12345678901234567890",
+    "email": "invalid email cooms , com .com. com",
+    "addressLine1": "!@#$%^&*()",
+    "city": "12345",
+    "state": "Invalid State",
+    "postalCode": "000",
+    "customerType": "Company"
+  },
+  "validData": {
+    "name": "Prasana",
+    "phone": "6380640174",
+    "addressLine1": "123 Tech Park, 4th Avenue",
+    "city": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "postalCode": "635108",
+    "country": "India",
+    "customerType": "Individual",
+    "addressType": "Billing"
+  }
+}
